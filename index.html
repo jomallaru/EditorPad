@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editor de Texto Web (Estilo WordPad)</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <div class="header-title">
+                <i class="fa-solid fa-file-word"></i>
+                <span>WebPad Editor</span>
+            </div>
+            <div class="header-actions">
+                <button id="new-doc" title="Nuevo Documento"><i class="fa-solid fa-file"></i> Nuevo</button>
+                <label for="open-file" class="button-label" title="Abrir Archivo">
+                    <i class="fa-solid fa-folder-open"></i> Abrir
+                    <input type="file" id="open-file" accept=".txt,.html" hidden>
+                </label>
+                <button id="save-txt" title="Guardar como .txt"><i class="fa-solid fa-floppy-disk"></i> Guardar TXT</button>
+                <button id="save-html" title="Guardar como .html"><i class="fa-solid fa-code"></i> Guardar HTML</button>
+            </div>
+        </header>
+
+        <div class="toolbar">
+            <div class="tool-group">
+                <button data-command="undo" title="Deshacer"><i class="fas fa-undo"></i></button>
+                <button data-command="redo" title="Rehacer"><i class="fas fa-redo"></i></button>
+            </div>
+            
+            <div class="tool-group">
+                <select id="font-name" title="Fuente">
+                    <option value="Arial">Arial</option>
+                    <option value="Verdana">Verdana</option>
+                    <option value="Georgia">Georgia</option>
+                    <option value="Times New Roman">Times New Roman</option>
+                    <option value="Courier New">Courier New</option>
+                </select>
+                <select id="font-size" title="Tamaño de Fuente">
+                    <option value="1">8     </option>
+                    <option value="2">10</option>
+                    <option value="3" selected>12</option>
+                    <option value="4">14</option>
+                    <option value="5">18</option>
+                    <option value="6">24</option>
+                    <option value="7">36</option>
+                </select>
+            </div>
+
+            <div class="tool-group">
+                <button data-command="bold" title="Negrita"><i class="fas fa-bold"></i></button>
+                <button data-command="italic" title="Cursiva"><i class="fas fa-italic"></i></button>
+                <button data-command="underline" title="Subrayado"><i class="fas fa-underline"></i></button>
+                <button data-command="strikethrough" title="Tachado"><i class="fas fa-strikethrough"></i></button>
+            </div>
+            
+            <div class="tool-group">
+                <label for="fore-color" title="Color de Texto">Color</label>
+                <input type="color" id="fore-color" value="#000000">
+                <label for="back-color" title="Color de Resaltado">Resaltado</label>
+                <input type="color" id="back-color" value="#ffffff">
+            </div>
+
+            <div class="tool-group">
+                <button data-command="justifyLeft" title="Alinear a la Izquierda"><i class="fas fa-align-left"></i></button>
+                <button data-command="justifyCenter" title="Centrar"><i class="fas fa-align-center"></i></button>
+                <button data-command="justifyRight" title="Alinear a la Derecha"><i class="fas fa-align-right"></i></button>
+                <button data-command="justifyFull" title="Justificar"><i class="fas fa-align-justify"></i></button>
+                <button data-command="insertUnorderedList" title="Lista con Viñetas"><i class="fas fa-list-ul"></i></button>
+                <button data-command="insertOrderedList" title="Lista Numerada"><i class="fas fa-list-ol"></i></button>
+            </div>
+            
+            <div class="tool-group">
+                <button data-command="createLink" title="Insertar Enlace"><i class="fas fa-link"></i></button>
+                <button data-command="unlink" title="Quitar Enlace"><i class="fas fa-unlink"></i></button>
+                <button data-command="removeFormat" title="Borrar Formato"><i class="fas fa-eraser"></i></button>
+            </div>
+        </div>
+        
+        <div id="editor" contenteditable="true" spellcheck="true">
+            Escribe aquí...
+        </div>
+
+        <footer class="app-footer">
+            Desarrollado por <strong>Tathan Llanos</strong> | 
+            <a href="https://github.com/jomallaru" target="_blank" rel="noopener noreferrer">
+                <i class="fab fa-github"></i> jomallaru
+            </a>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

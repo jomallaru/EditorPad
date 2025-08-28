@@ -1,0 +1,171 @@
+
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.app-container {
+    width: 90%;
+    max-width: 1000px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+    border: 1px solid #dcdfe3;
+    overflow: hidden; /* Clave para que los bordes redondeados afecten a los hijos */
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- ESTILOS DEL HEADER --- */
+.app-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: #343a40; /* Un gris oscuro moderno */
+    color: #f8f9fa;
+    border-bottom: 1px solid #495057;
+}
+
+.header-title {
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.header-title i {
+    margin-right: 10px;
+    color: #adb5bd;
+}
+
+.header-actions .button-label,
+.header-actions button {
+    background-color: #495057;
+    color: #f8f9fa;
+    border: 1px solid #6c757d;
+    padding: 6px 12px;
+    margin-left: 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    font-size: 0.9em;
+}
+
+.header-actions .button-label i,
+.header-actions button i {
+    margin-right: 5px;
+}
+
+.header-actions .button-label:hover,
+.header-actions button:hover {
+    background-color: #6c757d;
+    border-color: #adb5bd;
+}
+
+
+/* --- ESTILOS DE LA BARRA DE HERRAMIENTAS --- */
+.toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 10px;
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dcdfe3;
+}
+
+.tool-group {
+    display: flex;
+    align-items: center;
+    border-right: 2px solid #dcdfe3;
+    margin: 5px;
+    padding-right: 15px;
+}
+
+.tool-group:last-child {
+    border-right: none;
+}
+
+.toolbar button, .toolbar select, .toolbar input {
+    background-color: transparent;
+    border: 1px solid transparent;
+    border-radius: 4px;
+    margin: 0 2px;
+    padding: 8px 10px;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+    font-size: 14px;
+}
+
+.toolbar button:hover {
+    background-color: #e2e6ea;
+    border-color: #dae0e5;
+}
+
+.toolbar select {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    padding: 8px;
+    background: url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23007CB2%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E') no-repeat right 10px center;
+    background-size: 10px;
+    background-color: #fff;
+    border: 1px solid #ced4da;
+}
+
+.toolbar input[type="color"] {
+    width: 30px;
+    height: 30px;
+    padding: 2px;
+    border: 1px solid #ced4da;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+.toolbar label {
+    margin-left: 10px;
+    margin-right: 5px;
+    font-size: 14px;
+    color: #495057;
+}
+
+/* --- ESTILOS DEL EDITOR --- */
+#editor {
+    padding: 20px;
+    min-height: 500px;
+    outline: none;
+    line-height: 1.6;
+    font-size: 12pt;
+    color: #212529;
+    overflow-y: auto;
+    flex-grow: 1; /* Permite que el editor crezca para llenar el espacio */
+}
+
+/* --- ESTILOS DEL FOOTER --- */
+.app-footer {
+    padding: 12px 20px;
+    text-align: center;
+    font-size: 0.9em;
+    background-color: #f8f9fa;
+    border-top: 1px solid #dcdfe3;
+    color: #6c757d;
+}
+
+.app-footer a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.app-footer a:hover {
+    text-decoration: underline;
+}
+
+.app-footer i {
+    margin: 0 4px;
+}
